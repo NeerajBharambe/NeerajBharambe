@@ -1,10 +1,12 @@
-# Neeraj Bharambe
-
-**Computer Engineering Graduate (2026) | Business Analysis & Process Improvement | GRC & Technology Risk**
+![Neeraj Bharambe — Business Analysis and Technology Risk](assets/profile-banner.svg)
 
 Mumbai metropolitan region · Open to Mumbai, Navi Mumbai, Thane, Pune and remote opportunities · Available to join immediately
 
-[Connect on LinkedIn](https://www.linkedin.com/in/neerajbharambe/)
+<p align="center">
+  <a href="https://www.linkedin.com/in/neerajbharambe/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/NeerajBharambe/Employee-Lifecycle-Process-Transformation"><img src="https://img.shields.io/badge/Business_Analysis-Portfolio-0F766E?style=flat-square&amp;logo=github" alt="Business analysis portfolio"/></a>
+  <a href="https://github.com/NeerajBharambe/Enterprise-GRC-Portfolio"><img src="https://img.shields.io/badge/GRC-Portfolio-334155?style=flat-square&amp;logo=github" alt="GRC portfolio"/></a>
+</p>
 
 ## Professional profile
 
@@ -14,7 +16,7 @@ My independent learning portfolio combines business analysis, operational improv
 
 ## Selected projects
 
-### [Employee Lifecycle Process Transformation](https://github.com/NeerajBharambe/Employee-Lifecycle-Process-Transformation)
+[![Employee Lifecycle Process Transformation](assets/elpt-card.svg)](https://github.com/NeerajBharambe/Employee-Lifecycle-Process-Transformation)
 
 An AI-assisted business analysis simulation for a fictional 500-employee IT services organization, focused on onboarding and offboarding.
 
@@ -23,23 +25,17 @@ An AI-assisted business analysis simulation for a fictional 500-employee IT serv
 - Requirements traceability, planned UAT scenarios, hypothetical defects and risk controls.
 - Excel KPI dashboard based on 300 synthetic employee lifecycle records.
 
-### [Enterprise GRC & Information Security Management](https://github.com/NeerajBharambe/Enterprise-GRC-Portfolio)
-
 [![Enterprise GRC portfolio](assets/grc-card.svg)](https://github.com/NeerajBharambe/Enterprise-GRC-Portfolio)
 
 An AI-assisted fictional fintech case study spanning seven integrated modules: vendor risk, enterprise risk, ISO 27001 readiness, internal audit, ISMS documentation, business continuity and SOC 2 readiness.
 
-### [DataNest — Enterprise Content Management System](https://github.com/NeerajBharambe/DataNest-ECMS)
+[![DataNest — Enterprise Content Management System](assets/datanest-card.svg)](https://github.com/NeerajBharambe/DataNest-ECMS)
 
 A Django-based learning project exploring document lifecycle management, approval workflows, metadata, access permissions and activity tracking from an enterprise systems perspective.
-
-### [AIIMS Ransomware — Threat Model & Control Gap Analysis](https://github.com/NeerajBharambe/Cybersecurity-SOC-Portfolio/tree/main/project-2-aiims-threat-model)
 
 [![AIIMS ransomware case study](assets/aiims-card.svg)](https://github.com/NeerajBharambe/Cybersecurity-SOC-Portfolio/tree/main/project-2-aiims-threat-model)
 
 Public-source research into the 2022 incident, exploring MITRE ATT&CK mapping, potential ISO 27001 control gaps and remediation recommendations. Analytical inferences are distinguished from confirmed incident facts.
-
-### [Home SOC Lab](https://github.com/NeerajBharambe/Cybersecurity-SOC-Portfolio/tree/main/project-1-home-soc-lab)
 
 [![Home SOC Lab](assets/soc-card.svg)](https://github.com/NeerajBharambe/Cybersecurity-SOC-Portfolio/tree/main/project-1-home-soc-lab)
 
