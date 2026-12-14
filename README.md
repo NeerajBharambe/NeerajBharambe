@@ -1,58 +1,69 @@
-![Neeraj Bharambe — Governance, Risk and Compliance](assets/profile-banner.svg)
+# Neeraj Bharambe
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/neerajbharambe/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn"/></a>
-  <a href="https://github.com/NeerajBharambe/Enterprise-GRC-Portfolio"><img src="https://img.shields.io/badge/GRC-Portfolio-0F766E?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Explore GRC portfolio"/></a>
-  <a href="https://github.com/NeerajBharambe/Cybersecurity-SOC-Portfolio"><img src="https://img.shields.io/badge/Security-Case_Studies-334155?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Explore security case studies"/></a>
-</p>
+**Computer Engineering Graduate (2026) | Business Analysis & Process Improvement | GRC & Technology Risk**
+
+Mumbai metropolitan region · Open to Mumbai, Navi Mumbai, Thane, Pune and remote opportunities · Available to join immediately
+
+[Connect on LinkedIn](https://www.linkedin.com/in/neerajbharambe/)
 
 ## Professional profile
 
-Computer Engineering graduate (2026) pursuing entry-level opportunities in governance, risk and compliance, information security compliance, technology risk and IT audit.
+I am a Computer Engineering graduate interested in understanding business workflows, identifying risks and process gaps, and translating organizational needs into structured requirements, controls and measurable outcomes.
 
-My portfolio explores how security requirements translate into risk assessments, controls, evidence, remediation and operational resilience. I complement GRC learning with hands-on security monitoring and public-source threat analysis.
+My independent learning portfolio combines business analysis, operational improvement, governance, risk and compliance, and technical security investigations.
 
-**Mumbai metropolitan region · Open to Mumbai, Pune and remote opportunities · Available to join immediately**
+## Selected projects
 
-## Selected work
+### [Employee Lifecycle Process Transformation](https://github.com/NeerajBharambe/Employee-Lifecycle-Process-Transformation)
 
-[![Enterprise GRC Portfolio — seven integrated simulated modules](assets/grc-card.svg)](https://github.com/NeerajBharambe/Enterprise-GRC-Portfolio)
+An AI-assisted business analysis simulation for a fictional 500-employee IT services organization, focused on onboarding and offboarding.
 
-A fictional fintech case study connecting vendor risk, enterprise risk, ISO 27001 readiness, internal audit, ISMS documentation, business continuity and SOC 2 readiness. Includes AI-assisted simulated workbooks, dashboards and governance documents.
+- Stakeholder analysis, RACI, AS-IS and TO-BE process maps, and gap analysis.
+- BRD, FRD, user stories, acceptance criteria and requirements prioritization.
+- Requirements traceability, planned UAT scenarios, hypothetical defects and risk controls.
+- Excel KPI dashboard based on 300 synthetic employee lifecycle records.
 
-| 7 integrated modules | 5 simulated vendor assessments | 16 risk scenarios | 12 simulated audit procedures |
-|:---:|:---:|:---:|:---:|
+### [Enterprise GRC & Information Security Management](https://github.com/NeerajBharambe/Enterprise-GRC-Portfolio)
 
-[Explore all modules and dashboard previews →](https://github.com/NeerajBharambe/Enterprise-GRC-Portfolio)
+[![Enterprise GRC portfolio](assets/grc-card.svg)](https://github.com/NeerajBharambe/Enterprise-GRC-Portfolio)
+
+An AI-assisted fictional fintech case study spanning seven integrated modules: vendor risk, enterprise risk, ISO 27001 readiness, internal audit, ISMS documentation, business continuity and SOC 2 readiness.
+
+### [DataNest — Enterprise Content Management System](https://github.com/NeerajBharambe/DataNest-ECMS)
+
+A Django-based learning project exploring document lifecycle management, approval workflows, metadata, access permissions and activity tracking from an enterprise systems perspective.
+
+### [AIIMS Ransomware — Threat Model & Control Gap Analysis](https://github.com/NeerajBharambe/Cybersecurity-SOC-Portfolio/tree/main/project-2-aiims-threat-model)
 
 [![AIIMS ransomware case study](assets/aiims-card.svg)](https://github.com/NeerajBharambe/Cybersecurity-SOC-Portfolio/tree/main/project-2-aiims-threat-model)
 
-Public-source research into the 2022 incident, with MITRE ATT&CK mapping, potential ISO 27001 control gaps, detection recommendations and regulatory considerations. Analytical inferences are not independently confirmed incident facts.
+Public-source research into the 2022 incident, exploring MITRE ATT&CK mapping, potential ISO 27001 control gaps and remediation recommendations. Analytical inferences are distinguished from confirmed incident facts.
 
-[Read the case study →](https://github.com/NeerajBharambe/Cybersecurity-SOC-Portfolio/tree/main/project-2-aiims-threat-model)
+### [Home SOC Lab](https://github.com/NeerajBharambe/Cybersecurity-SOC-Portfolio/tree/main/project-1-home-soc-lab)
 
 [![Home SOC Lab](assets/soc-card.svg)](https://github.com/NeerajBharambe/Cybersecurity-SOC-Portfolio/tree/main/project-1-home-soc-lab)
 
-Controlled virtual lab using Wazuh SIEM, Ubuntu, Kali Linux and VirtualBox, with alert investigation reports and MITRE ATT&CK mapping.
-
-[Explore the lab and reports →](https://github.com/NeerajBharambe/Cybersecurity-SOC-Portfolio/tree/main/project-1-home-soc-lab)
+Controlled virtual lab using Wazuh SIEM, Ubuntu, Kali Linux and VirtualBox, exploring alert investigation, incident documentation and MITRE ATT&CK mapping.
 
 ## Knowledge & practical exposure
 
 | Domain | Areas explored |
 |---|---|
-| Governance | ISMS, security policies, SOPs, document control |
-| Risk management | TPRM, vendor due diligence, risk registers, treatment planning |
-| Compliance & assurance | ISO 27001:2022, Statement of Applicability, SOC 2 readiness |
-| Audit | Control testing, evidence review, findings and corrective action tracking |
+| Business analysis | Stakeholder analysis, process mapping, BRD, FRD, user stories, requirements traceability |
+| Operations & quality | RACI, gap analysis, SLA and KPI reporting, UAT planning, defect documentation |
+| Governance & risk | ISMS, policies, SOPs, TPRM, risk assessment and treatment |
+| Assurance | ISO 27001:2022, control testing, evidence review, corrective actions, SOC 2 readiness |
 | Operational resilience | BIA, BCP, DRP, RTO and RPO |
 | Technical security | Wazuh SIEM, MITRE ATT&CK, log analysis and incident investigation |
 
+**Tools explored:** Microsoft Excel, Word, GitHub, Mermaid, Django, Wazuh and VirtualBox.
+
 ## Portfolio scope
 
-These are independent learning projects, not paid client engagements or professional audits. The enterprise GRC case is AI-assisted and fictional; no claim of actual certification, attestation or production control implementation is made.
+These are independent learning projects, not paid client engagements. The employee lifecycle and enterprise GRC simulations are AI-assisted and fictional. No actual stakeholder interviews, UAT execution, production implementation, professional audit, certification or realized business benefits are claimed. The SOC lab is a controlled learning environment; the AIIMS case study is public-source research.
 
 ---
 
-<p align="center"><strong>Open to entry-level GRC, technology risk, IT audit and information security compliance opportunities.</strong></p>
-<p align="center"><a href="https://www.linkedin.com/in/neerajbharambe/">Connect with me on LinkedIn</a></p>
+**Open to entry-level business analysis, functional analysis, technology risk, GRC, IT audit, quality assurance and enterprise operations opportunities.**
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/neerajbharambe/)
